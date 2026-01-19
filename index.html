@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>מדיניות פרטיות - LinedUp</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+      background: #0C0F1D;
+      color: #94A3B8;
+      line-height: 1.8;
+      padding: 20px;
+    }
+    
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 40px 0;
+    }
+    
+    .header {
+      margin-bottom: 30px;
+    }
+    
+    .header h1 {
+      font-size: 1.75rem;
+      font-weight: bold;
+      color: white;
+    }
+    
+    .content {
+      background: #1A1F35;
+      border-radius: 16px;
+      padding: 24px;
+      border: 1px solid #2D3748;
+    }
+    
+    .update-date {
+      font-size: 0.875rem;
+      margin-bottom: 24px;
+    }
+    
+    section {
+      margin-bottom: 24px;
+    }
+    
+    h2 {
+      color: white;
+      font-size: 1.25rem;
+      font-weight: 600;
+      margin-bottom: 12px;
+    }
+    
+    p {
+      margin-bottom: 12px;
+    }
+    
+    ul {
+      margin-right: 16px;
+      margin-bottom: 12px;
+    }
+    
+    li {
+      margin-bottom: 8px;
+    }
+    
+    strong {
+      color: white;
+    }
+    
+    .footer {
+      padding-top: 16px;
+      border-top: 1px solid #2D3748;
+      text-align: center;
+      font-size: 0.875rem;
+    }
+    
+    a {
+      color: #FF6B35;
+      text-decoration: none;
+    }
+    
+    a:hover {
+      text-decoration: underline;
+    }
+    
+    .language-switch {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    
+    .language-switch a {
+      display: inline-block;
+      padding: 8px 20px;
+      background: #1A1F35;
+      border-radius: 8px;
+      margin: 0 5px;
+      font-size: 0.875rem;
+      cursor: pointer;
+    }
+    
+    .language-switch a.active {
+      background: linear-gradient(135deg, #FF6B35, #FF1744);
+      color: white;
+    }
+    
+    .english-section {
+      display: none;
+    }
+    
+    .english-section.show {
+      display: block;
+    }
+    
+    .hebrew-section.hide {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>מדיניות פרטיות</h1>
+    </div>
+    
+    <div class="language-switch">
+      <a onclick="showHebrew()" id="btn-he" class="active">עברית</a>
+      <a onclick="showEnglish()" id="btn-en">English</a>
+    </div>
+
+    <!-- Hebrew Version -->
+    <div class="content hebrew-section" id="hebrew">
+      <p class="update-date">עדכון אחרון: ינואר 2025</p>
+
+      <section>
+        <h2>1. מבוא</h2>
+        <p>
+          LinedUp היא פלטפורמה לניהול תורים וזימון פגישות. אנו מכבדים את פרטיותך ומחויבים להגן על המידע האישי שלך. 
+          מדיניות פרטיות זו מסבירה כיצד אנו אוספים, משתמשים ומגנים על המידע שלך.
+        </p>
+      </section>
+
+      <section>
+        <h2>2. מידע שאנו אוספים</h2>
+        <p><strong>מידע אישי שאתה מספק:</strong></p>
+        <ul>
+          <li>שם מלא</li>
+          <li>מספר טלפון</li>
+          <li>כתובת אימייל</li>
+          <li>פרטי תורים והזמנות</li>
+          <li>פרטי עסק (לבעלי עסקים)</li>
+        </ul>
+        <p><strong>מידע שנאסף אוטומטית:</strong></p>
+        <ul>
+          <li>סוג המכשיר ומערכת ההפעלה</li>
+          <li>כתובת IP</li>
+          <li>נתוני שימוש באפליקציה</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>3. כיצד אנו משתמשים במידע</h2>
+        <ul>
+          <li>ניהול וקביעת תורים</li>
+          <li>שליחת תזכורות ואישורים באמצעות WhatsApp</li>
+          <li>שיפור השירותים שלנו</li>
+          <li>תקשורת עם משתמשים לגבי חשבונותיהם</li>
+          <li>עיבוד תשלומים (לבעלי עסקים)</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>4. שיתוף מידע</h2>
+        <p>אנו לא מוכרים את המידע האישי שלך. אנו משתפים מידע רק:</p>
+        <ul>
+          <li>עם בעלי העסקים שאצלם קבעת תור</li>
+          <li>עם ספקי שירותים הכרחיים (כגון שירותי הודעות WhatsApp)</li>
+          <li>כאשר נדרש על פי חוק</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>5. אבטחת מידע</h2>
+        <p>
+          המידע שלך מאוחסן באופן מאובטח. אנו נוקטים באמצעי אבטחה מתאימים כדי להגן על המידע האישי שלך 
+          מפני גישה, שינוי, חשיפה או השמדה בלתי מורשית.
+        </p>
+      </section>
+
+      <section>
+        <h2>6. זכויותיך</h2>
+        <p>יש לך את הזכויות הבאות:</p>
+        <ul>
+          <li>לצפות במידע שאנו מחזיקים עליך</li>
+          <li>לבקש תיקון מידע שגוי</li>
+          <li>לבקש מחיקת המידע והחשבון שלך</li>
+          <li>לבטל קבלת הודעות בכל עת דרך ההגדרות</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>7. שמירת מידע</h2>
+        <p>
+          אנו שומרים את המידע האישי שלך כל עוד חשבונך פעיל או כנדרש לספק לך שירותים. 
+          ניתן לבקש מחיקת החשבון בכל עת.
+        </p>
+      </section>
+
+      <section>
+        <h2>8. שינויים במדיניות</h2>
+        <p>
+          אנו עשויים לעדכן מדיניות פרטיות זו מעת לעת. שינויים משמעותיים יפורסמו באפליקציה. 
+          המשך השימוש באפליקציה לאחר עדכון המדיניות מהווה הסכמה למדיניות החדשה.
+        </p>
+      </section>
+
+      <section>
+        <h2>9. יצירת קשר</h2>
+        <p>
+          לשאלות בנוגע למדיניות פרטיות זו, ניתן ליצור קשר במייל: 
+          <a href="mailto:yakir@solvedil.com">yakir@solvedil.com</a>
+        </p>
+      </section>
+
+      <div class="footer">
+        <p>בשימוש באפליקציה, אתה מסכים למדיניות פרטיות זו.</p>
+      </div>
+    </div>
+
+    <!-- English Version -->
+    <div class="content english-section" id="english" dir="ltr" style="text-align: left;">
+      <p class="update-date">Last Updated: January 2025</p>
+
+      <section>
+        <h2>1. Introduction</h2>
+        <p>
+          LinedUp is an appointment scheduling and management platform. We respect your privacy and are committed 
+          to protecting your personal information. This Privacy Policy explains how we collect, use, and protect your information.
+        </p>
+      </section>
+
+      <section>
+        <h2>2. Information We Collect</h2>
+        <p><strong>Personal information you provide:</strong></p>
+        <ul>
+          <li>Full name</li>
+          <li>Phone number</li>
+          <li>Email address</li>
+          <li>Appointment and booking details</li>
+          <li>Business details (for business owners)</li>
+        </ul>
+        <p><strong>Automatically collected information:</strong></p>
+        <ul>
+          <li>Device type and operating system</li>
+          <li>IP address</li>
+          <li>App usage data</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>3. How We Use Information</h2>
+        <ul>
+          <li>Managing and scheduling appointments</li>
+          <li>Sending reminders and confirmations via WhatsApp</li>
+          <li>Improving our services</li>
+          <li>Communicating with users about their accounts</li>
+          <li>Processing payments (for business owners)</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>4. Information Sharing</h2>
+        <p>We do not sell your personal information. We share information only:</p>
+        <ul>
+          <li>With businesses where you book appointments</li>
+          <li>With essential service providers (such as WhatsApp messaging services)</li>
+          <li>When required by law</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>5. Data Security</h2>
+        <p>
+          Your information is stored securely. We implement appropriate security measures to protect your personal 
+          information from unauthorized access, alteration, disclosure, or destruction.
+        </p>
+      </section>
+
+      <section>
+        <h2>6. Your Rights</h2>
+        <p>You have the following rights:</p>
+        <ul>
+          <li>View information we hold about you</li>
+          <li>Request correction of inaccurate information</li>
+          <li>Request deletion of your information and account</li>
+          <li>Unsubscribe from notifications at any time through settings</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>7. Data Retention</h2>
+        <p>
+          We retain your personal information as long as your account is active or as needed to provide services. 
+          You may request account deletion at any time.
+        </p>
+      </section>
+
+      <section>
+        <h2>8. Policy Changes</h2>
+        <p>
+          We may update this Privacy Policy from time to time. Significant changes will be posted in the app. 
+          Continued use of the app after policy updates constitutes acceptance of the new policy.
+        </p>
+      </section>
+
+      <section>
+        <h2>9. Contact Us</h2>
+        <p>
+          For questions about this Privacy Policy, contact us at: 
+          <a href="mailto:yakir@solvedil.com">yakir@solvedil.com</a>
+        </p>
+      </section>
+
+      <div class="footer">
+        <p>By using the app, you agree to this Privacy Policy.</p>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function showHebrew() {
+      document.getElementById('hebrew').classList.remove('hide');
+      document.getElementById('english').classList.remove('show');
+      document.getElementById('btn-he').classList.add('active');
+      document.getElementById('btn-en').classList.remove('active');
+    }
+    
+    function showEnglish() {
+      document.getElementById('hebrew').classList.add('hide');
+      document.getElementById('english').classList.add('show');
+      document.getElementById('btn-en').classList.add('active');
+      document.getElementById('btn-he').classList.remove('active');
+    }
+  </script>
+</body>
+</html>
